@@ -4,7 +4,7 @@ class Calculator:
     def __init__(self, root):
         self.root = root
         self.root.title("CODSOFT - Calculator")
-        self.root.geometry("360x500")
+        self.root.geometry("360x500") 
         self.root.config(bg="#1e1e1e")
 
         self.expression = ""
